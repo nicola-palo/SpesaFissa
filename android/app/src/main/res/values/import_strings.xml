@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_title">Import data</string>
+    <string name="import_restore_backup_title">Restore a CSV backup</string>
+    <string name="import_restore_backup_subtitle">You can use a file exported from SpesaFissa on this or another phone.</string>
+    <string name="import_how_it_works_title">How import works</string>
+    <string name="import_how_it_works_body">• Recurrence, due dates, amounts, notes and payment dates are recovered.\n• Same name, category and recurrence: data is merged.\n• Existing due dates are not duplicated.\n• If a local due date is open and paid in the file, it is updated.</string>
+    <string name="import_local_note">The file is read only on this phone. Older CSV files without the newer columns are accepted; in that case the first available due date is used as the reference.</string>
+    <string name="import_in_progress">Importing...</string>
+    <string name="import_choose_file">Choose CSV file</string>
+    <string name="import_result_title">Import completed</string>
+    <plurals name="import_result_payments_added">
+        <item quantity="one">New payment: %d</item>
+        <item quantity="other">New payments: %d</item>
+    </plurals>
+    <plurals name="import_result_payments_merged">
+        <item quantity="one">Recurrence merged: %d</item>
+        <item quantity="other">Recurrences merged: %d</item>
+    </plurals>
+    <plurals name="import_result_occurrences_added">
+        <item quantity="one">Due date added: %d</item>
+        <item quantity="other">Due dates added: %d</item>
+    </plurals>
+    <plurals name="import_result_occurrences_updated">
+        <item quantity="one">Paid status updated: %d</item>
+        <item quantity="other">Paid statuses updated: %d</item>
+    </plurals>
+    <plurals name="import_result_duplicates_skipped">
+        <item quantity="one">Duplicate or already existing row: %d</item>
+        <item quantity="other">Duplicate or already existing rows: %d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,27 @@
+# File locali e segreti
+**/local.properties
+**/signing.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Build e cache
+**/build/
+**/.gradle/
+**/.kotlin/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Artefatti di release e backup
+play-store/release/
+**/*-backup/
+
+# Export contenenti dati utente
+*.csv
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

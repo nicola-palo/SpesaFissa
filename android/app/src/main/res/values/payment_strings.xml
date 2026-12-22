@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Payment detail screen -->
+    <string name="payment_detail_title">Details</string>
+    <string name="payment_not_found_title">Payment not found</string>
+    <string name="payment_not_found_message">It may have been deleted. Go back to the list to continue.</string>
+    <string name="payment_delete_payment_description">Delete payment</string>
+    <string name="payment_status_no_open">No open due date</string>
+    <string name="payment_status_paid_early">Paid early · %1$s</string>
+    <string name="payment_status_paid">Paid · %1$s</string>
+    <string name="payment_status_overdue">Overdue · %1$s</string>
+    <string name="payment_status_next">Next payment · %1$s</string>
+    <string name="payment_frequency_label">Frequency</string>
+    <string name="payment_next_date_label">Next date</string>
+    <string name="payment_reminder_label">Reminder</string>
+    <string name="payment_reminder_off">Off</string>
+    <string name="payment_state_label">Status</string>
+    <string name="payment_state_active">Active</string>
+    <string name="payment_state_paused">Paused</string>
+    <string name="payment_history_eyebrow">History</string>
+    <string name="payment_history_title">Recent payments</string>
+    <string name="payment_history_empty_title">No payments recorded</string>
+    <string name="payment_history_empty_message">Use “Mark as paid” to create the first entry in the history.</string>
+    <string name="payment_paid_on">Paid on %1$s</string>
+    <string name="payment_paid_date_label">Payment date</string>
+    <string name="payment_paid_early_hint">You can mark it as paid even before the due date.</string>
+    <string name="payment_paid_date_hint">You can change the actual payment date.</string>
+    <string name="payment_history_note">Paid occurrences stay in the history even when you change the recurrence.</string>
+    <string name="payment_delete_dialog_title">Delete payment?</string>
+    <string name="payment_delete_dialog_message">Reminders and history will also be removed. This action cannot be undone.</string>
+
+    <!-- Shared payment actions -->
+    <string name="payment_action_cancel">Cancel</string>
+    <string name="payment_action_confirm">Confirm</string>
+    <string name="payment_action_delete">Delete</string>
+    <string name="payment_action_edit">Edit</string>
+    <string name="payment_action_no_due">No due date</string>
+    <string name="payment_action_paid_recorded">Payment recorded</string>
+    <string name="payment_action_mark_paid_early">Mark paid early</string>
+    <string name="payment_action_mark_paid">Mark as paid</string>
+
+    <!-- Payment form screen -->
+    <string name="payment_error_name">Enter the payment name.</string>
+    <string name="payment_error_amount">Enter an amount greater than zero, with at most two decimal places.</string>
+    <string name="payment_form_edit_title">Edit payment</string>
+    <string name="payment_form_new_title">New payment</string>
+    <string name="payment_form_edit_heading">Edit recurrence</string>
+    <string name="payment_form_new_heading">New recurrence</string>
+    <string name="payment_form_subtitle">Just a few details. You can change them anytime.</string>
+    <string name="payment_form_name_label">Payment name</string>
+    <string name="payment_form_name_placeholder">E.g. Home internet</string>
+    <string name="payment_form_amount_label">Amount</string>
+    <string name="payment_form_amount_placeholder">0.00</string>
+    <string name="payment_form_category_label">Category</string>
+    <string name="payment_form_next_due_label">Next due date</string>
+    <string name="payment_form_reminder_hint">Notify before the due date</string>
+    <string name="payment_form_reminder_advance_label">Reminder timing</string>
+    <string name="payment_reminder_same_day">On the due date</string>
+    <string name="payment_form_color_label">Color</string>
+    <string name="payment_color_description">Color %1$d</string>
+    <string name="payment_form_notes_label">Note (optional)</string>
+    <string name="payment_form_notes_placeholder">E.g. fiber plan, customer number...</string>
+    <string name="payment_form_active_label">Active recurrence</string>
+    <string name="payment_form_active_hint">When paused, no new open due dates are generated.</string>
+    <string name="payment_form_saving">Saving...</string>
+    <string name="payment_form_save">Save payment</string>
+
+    <plurals name="payment_reminder_days_before">
+        <item quantity="one">%d day before</item>
+        <item quantity="other">%d days before</item>
+    </plurals>
+</resources>

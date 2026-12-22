@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Errori del repository dei pagamenti -->
+    <string name="data_error_payment_not_found">Pagamento non trovato</string>
+    <string name="data_error_paid_date_future">La data di pagamento non può essere nel futuro.</string>
+    <string name="data_error_import_paid_date_future">Riga %1$d: la data di pagamento non può essere nel futuro.</string>
+    <string name="data_error_payment_name_required">Il nome è obbligatorio</string>
+    <string name="data_error_payment_amount_positive">L\'importo deve essere maggiore di zero</string>
+    <string name="data_error_payment_reminder_days">Anticipo non valido</string>
+
+    <!-- Errori di importazione CSV -->
+    <string name="data_error_csv_empty">Il file CSV è vuoto.</string>
+    <string name="data_error_csv_missing_headers">Intestazioni mancanti: %1$s. Usa un CSV esportato da SpesaFissa.</string>
+    <string name="data_error_csv_row">Riga %1$d: %2$s</string>
+    <string name="data_error_csv_required_field">%1$s è obbligatoria.</string>
+    <string name="data_error_csv_invalid_date">%1$s non valida: %2$s.</string>
+    <string name="data_error_csv_invalid_amount">Importo EUR non valido.</string>
+    <string name="data_error_csv_invalid_estimated_first_due_date">Prima scadenza stimata non valida.</string>
+    <string name="data_error_csv_invalid_recurrence">Ricorrenza non valida: %1$s.</string>
+    <string name="data_error_csv_unclosed_quotes">Virgolette non chiuse nel file CSV.</string>
+
+    <!-- Etichette localizzate usate solo nei messaggi di errore CSV -->
+    <string name="data_field_name">Nome</string>
+    <string name="data_field_recurrence">Ricorrenza</string>
+    <string name="data_field_due_date">Scadenza</string>
+    <string name="data_field_paid_date">Data pagamento</string>
+    <string name="data_field_first_due_date">Prima scadenza</string>
+    <string name="data_field_import_limit">Limite importazione</string>
+
+    <!-- Notifiche dei pagamenti in scadenza -->
+    <string name="data_notification_channel_name">Promemoria %1$s</string>
+    <string name="data_notification_channel_description">Avvisi per i pagamenti ricorrenti in scadenza</string>
+    <string name="data_notification_payment_overdue">Pagamento scaduto</string>
+    <string name="data_notification_payment_due_today">Pagamento in scadenza oggi</string>
+    <string name="data_notification_payment_upcoming">Prossimo pagamento</string>
+    <string name="data_notification_payment_body">%1$s · %2$s · %3$s</string>
+</resources>

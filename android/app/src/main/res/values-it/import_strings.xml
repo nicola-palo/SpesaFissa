@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_title">Importa dati</string>
+    <string name="import_restore_backup_title">Ripristina un backup CSV</string>
+    <string name="import_restore_backup_subtitle">Puoi usare un file esportato da SpesaFissa su questo o su un altro telefono.</string>
+    <string name="import_how_it_works_title">Come viene importato</string>
+    <string name="import_how_it_works_body">• Ricorrenza, scadenze, importi, note e date di pagamento vengono recuperati.\n• Stesso nome, categoria e ricorrenza: i dati vengono uniti.\n• Le scadenze già presenti non vengono duplicate.\n• Se una scadenza locale è aperta e nel file è pagata, viene aggiornata.</string>
+    <string name="import_local_note">Il file viene letto solo sul telefono. I vecchi CSV senza le nuove colonne sono accettati; in quel caso la prima scadenza disponibile viene usata come riferimento.</string>
+    <string name="import_in_progress">Importazione in corso...</string>
+    <string name="import_choose_file">Scegli file CSV</string>
+    <string name="import_result_title">Importazione completata</string>
+    <plurals name="import_result_payments_added">
+        <item quantity="one">Nuovo pagamento: %d</item>
+        <item quantity="other">Nuovi pagamenti: %d</item>
+    </plurals>
+    <plurals name="import_result_payments_merged">
+        <item quantity="one">Ricorrenza unita: %d</item>
+        <item quantity="other">Ricorrenze unite: %d</item>
+    </plurals>
+    <plurals name="import_result_occurrences_added">
+        <item quantity="one">Scadenza aggiunta: %d</item>
+        <item quantity="other">Scadenze aggiunte: %d</item>
+    </plurals>
+    <plurals name="import_result_occurrences_updated">
+        <item quantity="one">Stato pagato aggiornato: %d</item>
+        <item quantity="other">Stati pagati aggiornati: %d</item>
+    </plurals>
+    <plurals name="import_result_duplicates_skipped">
+        <item quantity="one">Riga duplicata o già presente: %d</item>
+        <item quantity="other">Righe duplicate o già presenti: %d</item>
+    </plurals>
+</resources>

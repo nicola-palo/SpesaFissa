@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_notifications_blocked_toast">Attiva le notifiche di %1$s nelle impostazioni Android.</string>
+    <string name="settings_notifications_permission_denied_toast">Permesso notifiche negato. Puoi modificarlo nelle impostazioni Android.</string>
+
+    <string name="settings_eyebrow_your_space">Il tuo spazio</string>
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_subtitle">Preferenze e privacy dell’app.</string>
+    <string name="settings_local_data_subtitle">Dati solo su questo dispositivo</string>
+    <string name="settings_local_only_pill">Solo locale</string>
+
+    <string name="settings_section_preferences_eyebrow">Preferenze</string>
+    <string name="settings_section_reminders_title">Promemoria</string>
+    <string name="settings_notifications_title">Notifiche</string>
+    <string name="settings_notifications_subtitle_on">Avvisi attivi per le prossime scadenze</string>
+    <string name="settings_notifications_subtitle_off">Attiva gli avvisi per le prossime scadenze</string>
+    <string name="settings_reminder_days_title">Anticipo predefinito</string>
+    <plurals name="settings_reminder_days_subtitle">
+        <item quantity="one">%d giorno prima · nuovi pagamenti</item>
+        <item quantity="other">%d giorni prima · nuovi pagamenti</item>
+    </plurals>
+    <string name="settings_edit_action">Modifica</string>
+    <string name="settings_reminder_day_of">Il giorno della scadenza</string>
+    <plurals name="settings_reminder_days_before">
+        <item quantity="one">%d giorno prima</item>
+        <item quantity="other">%d giorni prima</item>
+    </plurals>
+    <string name="settings_currency_title">Valuta</string>
+    <string name="settings_currency_subtitle">Euro · EUR</string>
+    <string name="settings_currency_code">EUR</string>
+
+    <string name="settings_section_general_eyebrow">Aspetto e dati</string>
+    <string name="settings_section_general_title">Generale</string>
+    <string name="settings_dark_mode_title">Tema scuro</string>
+    <string name="settings_dark_mode_subtitle_on">Attivo, con colori tenui</string>
+    <string name="settings_dark_mode_subtitle_off">Attiva i colori scuri</string>
+    <string name="settings_history_title">Storico e backup</string>
+    <string name="settings_history_subtitle">Mesi precedenti, CSV e Drive presto</string>
+    <string name="settings_export_title">Esporta dati</string>
+    <string name="settings_export_subtitle">Crea un file CSV da aprire in Excel</string>
+    <string name="settings_import_title">Importa dati</string>
+    <string name="settings_import_subtitle">Ripristina un CSV da questo o un altro telefono</string>
+
+    <string name="settings_local_default_title">Locale di default</string>
+    <string name="settings_local_default_message">Salvataggio locale ed export CSV. Drive arriverà in una versione successiva e richiederà la tua autorizzazione.</string>
+    <string name="settings_version_footer">%1$s · MVP 0.1.0</string>
+</resources>

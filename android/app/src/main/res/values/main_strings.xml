@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home -->
+    <string name="main_home_eyebrow">Your expenses</string>
+    <string name="main_home_title_line1">Your expenses,</string>
+    <string name="main_home_title_line2">under control.</string>
+    <string name="main_cd_open_agenda">Open due dates</string>
+    <string name="main_cd_open_settings">Open settings</string>
+    <string name="main_new_payment">New payment</string>
+    <string name="main_quick_add_subtitle">Add a recurrence</string>
+    <string name="main_quick_history_title">Monthly history</string>
+    <string name="main_quick_history_subtitle">Review previous months</string>
+    <string name="main_upcoming">Upcoming</string>
+    <string name="main_upcoming_payments_title">Upcoming payments</string>
+    <string name="main_see_all">See all</string>
+    <string name="main_empty_home_title">No upcoming due dates</string>
+    <string name="main_empty_home_message">Add your first recurring payment to see the next dates here.</string>
+    <string name="main_home_note_local">Data stays on your phone. Drive backup will be optional in a later version.</string>
+    <string name="main_balance_total_label">Total due / month</string>
+    <string name="main_balance_paid">%1$s paid</string>
+    <string name="main_balance_remaining">%1$s upcoming</string>
+    <string name="main_balance_progress">%1$d%% completed</string>
+    <string name="main_balance_paid_count">%1$d of %2$d paid</string>
+
+    <!-- Payments -->
+    <string name="main_payments_eyebrow">Your wallet</string>
+    <string name="main_payments_title">Payments</string>
+    <string name="main_payments_subtitle">Manage all your recurrences in one place.</string>
+    <string name="main_search_placeholder">Search a payment</string>
+    <string name="main_filter_all">All</string>
+    <string name="main_filter_paid">Paid</string>
+    <string name="main_paused">Paused</string>
+    <string name="main_history_action">%1$s · History</string>
+    <string name="main_empty_payments_title">No payments</string>
+    <string name="main_empty_payments_message_add">Add your first recurrence with the + button.</string>
+    <string name="main_empty_payments_message_filter">Try changing the filter or search term.</string>
+    <string name="main_payments_note_delete">To delete a single payment, open it and use the trash icon at the top right.</string>
+    <plurals name="main_payments_count">
+        <item quantity="one">%d payment</item>
+        <item quantity="other">%d payments</item>
+    </plurals>
+
+    <!-- Agenda -->
+    <string name="main_agenda_eyebrow">Plan without worries</string>
+    <string name="main_due_dates">Due dates</string>
+    <string name="main_agenda_subtitle">What\'s coming, already in order.</string>
+    <string name="main_cd_open_history">Open monthly history</string>
+    <string name="main_agenda_next30_label">NEXT 30 DAYS</string>
+    <string name="main_agenda_expected_total">Expected total · %1$s</string>
+    <string name="main_agenda_overdue_eyebrow">To catch up on</string>
+    <string name="main_agenda_overdue_title">Overdue</string>
+    <string name="main_agenda_later">Later</string>
+    <string name="main_empty_agenda_title">No open due dates</string>
+    <string name="main_empty_agenda_message">When you add a recurrence, your dates will show up here in order.</string>
+    <string name="main_agenda_note">Dates are calculated from your saved recurrences and update automatically.</string>
+    <plurals name="main_agenda_upcoming_count">
+        <item quantity="one">%d upcoming payment</item>
+        <item quantity="other">%d upcoming payments</item>
+    </plurals>
+
+    <!-- Shared components -->
+    <string name="main_cd_back">Back</string>
+    <string name="main_status_paid_early">Paid early · %1$s</string>
+    <string name="main_status_paid">Paid · %1$s</string>
+    <string name="main_status_overdue">Overdue · %1$s</string>
+    <string name="main_status_upcoming">Upcoming · %1$s</string>
+    <string name="main_per_year">/ year</string>
+
+    <!-- App shell and navigation -->
+    <string name="main_edit_payment_title">Edit payment</string>
+    <string name="main_payment_not_found_title">Payment not found</string>
+    <string name="main_payment_not_found_message">Go back to the list and select an available recurrence.</string>
+    <string name="main_nav_home">Home</string>
+    <string name="main_nav_add">Add</string>
+    <string name="main_nav_settings_short">Options</string>
+    <string name="main_nav_settings">Settings</string>
+
+    <!-- ViewModel errors -->
+    <string name="main_error_import_open_file">Unable to open the selected file.</string>
+    <string name="main_error_operation_failed">Operation failed</string>
+</resources>

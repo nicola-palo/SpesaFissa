@@ -1,0 +1,6 @@
+Screenshot Play ancora da acquisire.
+
+Servono almeno 2 screenshot telefono reali, fino a 8, in PNG o JPEG.
+Acquisire le schermate principali in inglese e italiano dopo aver sbloccato il telefono e completato i test Compose.
+Usare solo dati DEMO riconoscibili ed eliminarli subito dopo dal dispositivo.
+La cartella resterà volutamente vuota finché gli screenshot non saranno stati verificati.

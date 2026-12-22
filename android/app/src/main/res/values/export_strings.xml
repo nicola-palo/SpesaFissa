@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_title">Export data</string>
+    <string name="export_choose_period_title">Choose the period</string>
+    <string name="export_choose_period_subtitle">Select one or more months, even across different years.</string>
+    <string name="export_single_file_title">A single CSV file</string>
+    <string name="export_single_file_description">One row per payment, with month and year columns. Easier to open and filter in Excel.</string>
+    <string name="export_period_eyebrow">Period</string>
+    <string name="export_months_years_title">Months and years</string>
+    <plurals name="export_selected_months_count">
+        <item quantity="one">%d month</item>
+        <item quantity="other">%d months</item>
+    </plurals>
+    <string name="export_select_all">Select all</string>
+    <string name="export_deselect">Deselect</string>
+    <string name="export_years_note">Available years come from saved data. The CSV contains only the selected months.</string>
+    <string name="export_import_csv_button">Import a CSV file</string>
+    <string name="export_cancel">Cancel</string>
+    <string name="export_button_select_month">Select a month</string>
+    <plurals name="export_button_export_months">
+        <item quantity="one">Export %d month</item>
+        <item quantity="other">Export %d months</item>
+    </plurals>
+    <plurals name="export_year_selected_months">
+        <item quantity="one">%d month selected</item>
+        <item quantity="other">%d months selected</item>
+    </plurals>
+    <string name="export_expand_months">Expand months</string>
+    <string name="export_collapse_months">Collapse months</string>
+    <string name="export_error_content_unavailable">Content no longer available. Please try the export again.</string>
+    <string name="export_error_cannot_open_file">Cannot open the selected file</string>
+    <string name="export_success_saved">CSV saved to the chosen folder.</string>
+    <string name="export_error_failed">Export failed: %1$s</string>
+</resources>

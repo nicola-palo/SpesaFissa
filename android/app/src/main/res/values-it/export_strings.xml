@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_title">Esporta dati</string>
+    <string name="export_choose_period_title">Scegli il periodo</string>
+    <string name="export_choose_period_subtitle">Seleziona uno o più mesi, anche appartenenti ad anni diversi.</string>
+    <string name="export_single_file_title">Un unico file CSV</string>
+    <string name="export_single_file_description">Una riga per pagamento, con colonne Mese e Anno. Più semplice da aprire e filtrare in Excel.</string>
+    <string name="export_period_eyebrow">Periodo</string>
+    <string name="export_months_years_title">Mesi e anni</string>
+    <plurals name="export_selected_months_count">
+        <item quantity="one">%d mese</item>
+        <item quantity="other">%d mesi</item>
+    </plurals>
+    <string name="export_select_all">Seleziona tutto</string>
+    <string name="export_deselect">Deseleziona</string>
+    <string name="export_years_note">Gli anni disponibili derivano dai dati salvati. Il CSV contiene solo i mesi selezionati.</string>
+    <string name="export_import_csv_button">Importa un file CSV</string>
+    <string name="export_cancel">Annulla</string>
+    <string name="export_button_select_month">Seleziona un mese</string>
+    <plurals name="export_button_export_months">
+        <item quantity="one">Esporta %d mese</item>
+        <item quantity="other">Esporta %d mesi</item>
+    </plurals>
+    <plurals name="export_year_selected_months">
+        <item quantity="one">%d mese selezionato</item>
+        <item quantity="other">%d mesi selezionati</item>
+    </plurals>
+    <string name="export_expand_months">Apri i mesi</string>
+    <string name="export_collapse_months">Chiudi i mesi</string>
+    <string name="export_error_content_unavailable">Contenuto non più disponibile. Riprova l’esportazione.</string>
+    <string name="export_error_cannot_open_file">Impossibile aprire il file selezionato</string>
+    <string name="export_success_saved">CSV salvato nella cartella scelta.</string>
+    <string name="export_error_failed">Esportazione non riuscita: %1$s</string>
+</resources>

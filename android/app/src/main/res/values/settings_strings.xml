@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_notifications_blocked_toast">Enable %1$s notifications in Android settings.</string>
+    <string name="settings_notifications_permission_denied_toast">Notification permission denied. You can change it in Android settings.</string>
+
+    <string name="settings_eyebrow_your_space">Your space</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">App preferences and privacy.</string>
+    <string name="settings_local_data_subtitle">Data only on this device</string>
+    <string name="settings_local_only_pill">Local only</string>
+
+    <string name="settings_section_preferences_eyebrow">Preferences</string>
+    <string name="settings_section_reminders_title">Reminders</string>
+    <string name="settings_notifications_title">Notifications</string>
+    <string name="settings_notifications_subtitle_on">Alerts active for upcoming deadlines</string>
+    <string name="settings_notifications_subtitle_off">Enable alerts for upcoming deadlines</string>
+    <string name="settings_reminder_days_title">Default reminder</string>
+    <plurals name="settings_reminder_days_subtitle">
+        <item quantity="one">%d day before · new payments</item>
+        <item quantity="other">%d days before · new payments</item>
+    </plurals>
+    <string name="settings_edit_action">Edit</string>
+    <string name="settings_reminder_day_of">On the due date</string>
+    <plurals name="settings_reminder_days_before">
+        <item quantity="one">%d day before</item>
+        <item quantity="other">%d days before</item>
+    </plurals>
+    <string name="settings_currency_title">Currency</string>
+    <string name="settings_currency_subtitle">Euro · EUR</string>
+    <string name="settings_currency_code">EUR</string>
+
+    <string name="settings_section_general_eyebrow">Appearance and data</string>
+    <string name="settings_section_general_title">General</string>
+    <string name="settings_dark_mode_title">Dark theme</string>
+    <string name="settings_dark_mode_subtitle_on">On, with soft colors</string>
+    <string name="settings_dark_mode_subtitle_off">Enable dark colors</string>
+    <string name="settings_history_title">History and backup</string>
+    <string name="settings_history_subtitle">Previous months, CSV and Drive soon</string>
+    <string name="settings_export_title">Export data</string>
+    <string name="settings_export_subtitle">Create a CSV file to open in Excel</string>
+    <string name="settings_import_title">Import data</string>
+    <string name="settings_import_subtitle">Restore a CSV from this or another phone</string>
+
+    <string name="settings_local_default_title">Local by default</string>
+    <string name="settings_local_default_message">Local storage and CSV export. Drive will arrive in a later version and will require your authorization.</string>
+    <string name="settings_version_footer">%1$s · MVP 0.1.0</string>
+</resources>

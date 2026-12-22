@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recurrence_monthly">Ogni mese</string>
+    <string name="recurrence_monthly_short">Mensile</string>
+    <string name="recurrence_weekly">Ogni settimana</string>
+    <string name="recurrence_weekly_short">Settimanale</string>
+    <string name="recurrence_every_2_months">Ogni 2 mesi</string>
+    <string name="recurrence_every_2_months_short">Ogni 2 mesi</string>
+    <string name="recurrence_every_3_months">Ogni 3 mesi</string>
+    <string name="recurrence_every_3_months_short">Ogni 3 mesi</string>
+    <string name="recurrence_yearly">Ogni anno</string>
+    <string name="recurrence_yearly_short">Annuale</string>
+
+    <string name="category_home">Casa</string>
+    <string name="category_leisure">Svago</string>
+    <string name="category_auto">Auto</string>
+    <string name="category_health">Salute</string>
+    <string name="category_work">Lavoro</string>
+    <string name="category_other">Altro</string>
+</resources>

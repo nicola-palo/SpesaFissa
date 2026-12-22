@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_title">Monthly history</string>
+    <string name="history_export_action_description">Choose the periods to export</string>
+
+    <string name="history_your_months_title">Your months</string>
+    <string name="history_your_months_subtitle">Review spending, payments and monthly closures.</string>
+
+    <string name="history_empty_title">No history yet</string>
+    <string name="history_empty_message">Months will appear here after you save your first recurrence.</string>
+
+    <string name="history_backup_title">Backup and export</string>
+    <string name="history_backup_subtitle">Choose how to keep a copy of your data.</string>
+    <string name="history_local_save_title">Local save</string>
+    <string name="history_local_save_subtitle">Automatic on this phone</string>
+    <string name="history_active_badge">Active</string>
+    <string name="history_export_csv_button">Export CSV</string>
+    <string name="history_connect_drive_button">Connect Drive</string>
+    <string name="history_import_csv_button">Import CSV</string>
+    <string name="history_drive_note">Drive will be available in a future update. For now you can save a copy with CSV.</string>
+
+    <string name="history_total_title">Total expenses</string>
+    <plurals name="history_months_count">
+        <item quantity="one">%d month</item>
+        <item quantity="other">%d months</item>
+    </plurals>
+    <plurals name="history_items_count">
+        <item quantity="one">%d entry</item>
+        <item quantity="other">%d entries</item>
+    </plurals>
+    <string name="history_total_summary">%1$s · %2$s</string>
+    <string name="history_paid_count">Paid · %1$d/%2$d</string>
+    <string name="history_all_paid">All paid</string>
+    <string name="history_upcoming">Upcoming</string>
+
+    <string name="history_month_paid_count">%1$d of %2$d paid</string>
+    <string name="history_month_fully_paid">Fully paid</string>
+    <string name="history_month_remaining">%1$s upcoming</string>
+    <string name="history_status_paid">Paid</string>
+    <string name="history_status_overdue">Overdue</string>
+    <string name="history_export_month_button">Export %1$s to CSV</string>
+</resources>

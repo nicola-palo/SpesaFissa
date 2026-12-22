@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home -->
+    <string name="main_home_eyebrow">Le tue uscite</string>
+    <string name="main_home_title_line1">Le tue uscite,</string>
+    <string name="main_home_title_line2">sotto controllo.</string>
+    <string name="main_cd_open_agenda">Apri le scadenze</string>
+    <string name="main_cd_open_settings">Apri impostazioni</string>
+    <string name="main_new_payment">Nuovo pagamento</string>
+    <string name="main_quick_add_subtitle">Aggiungi una ricorrenza</string>
+    <string name="main_quick_history_title">Storico mensile</string>
+    <string name="main_quick_history_subtitle">Rivedi i mesi precedenti</string>
+    <string name="main_upcoming">In arrivo</string>
+    <string name="main_upcoming_payments_title">Prossimi pagamenti</string>
+    <string name="main_see_all">Vedi tutti</string>
+    <string name="main_empty_home_title">Nessuna scadenza in arrivo</string>
+    <string name="main_empty_home_message">Aggiungi il tuo primo pagamento ricorrente per vedere qui le prossime date.</string>
+    <string name="main_home_note_local">I dati restano sul telefono. Il backup Drive sarà facoltativo in una versione successiva.</string>
+    <string name="main_balance_total_label">Totale in scadenza / mese</string>
+    <string name="main_balance_paid">%1$s pagati</string>
+    <string name="main_balance_remaining">%1$s in arrivo</string>
+    <string name="main_balance_progress">%1$d%% completato</string>
+    <string name="main_balance_paid_count">%1$d su %2$d pagati</string>
+
+    <!-- Payments -->
+    <string name="main_payments_eyebrow">Il tuo portafoglio</string>
+    <string name="main_payments_title">Pagamenti</string>
+    <string name="main_payments_subtitle">Gestisci tutte le ricorrenze in un unico posto.</string>
+    <string name="main_search_placeholder">Cerca un pagamento</string>
+    <string name="main_filter_all">Tutti</string>
+    <string name="main_filter_paid">Pagati</string>
+    <string name="main_paused">In pausa</string>
+    <string name="main_history_action">%1$s · Storico</string>
+    <string name="main_empty_payments_title">Nessun pagamento</string>
+    <string name="main_empty_payments_message_add">Aggiungi la prima ricorrenza con il pulsante +.</string>
+    <string name="main_empty_payments_message_filter">Prova a cambiare filtro o termine di ricerca.</string>
+    <string name="main_payments_note_delete">Per eliminare un singolo pagamento, aprilo e usa il cestino in alto a destra.</string>
+    <plurals name="main_payments_count">
+        <item quantity="one">%d pagamento</item>
+        <item quantity="other">%d pagamenti</item>
+    </plurals>
+
+    <!-- Agenda -->
+    <string name="main_agenda_eyebrow">Pianifica senza pensieri</string>
+    <string name="main_due_dates">Scadenze</string>
+    <string name="main_agenda_subtitle">Ciò che arriva, già messo in ordine.</string>
+    <string name="main_cd_open_history">Apri lo storico mensile</string>
+    <string name="main_agenda_next30_label">PROSSIMI 30 GIORNI</string>
+    <string name="main_agenda_expected_total">Totale previsto · %1$s</string>
+    <string name="main_agenda_overdue_eyebrow">Da recuperare</string>
+    <string name="main_agenda_overdue_title">Scaduti</string>
+    <string name="main_agenda_later">Poi</string>
+    <string name="main_empty_agenda_title">Nessuna scadenza aperta</string>
+    <string name="main_empty_agenda_message">Quando aggiungi una ricorrenza, qui troverai le date in ordine.</string>
+    <string name="main_agenda_note">Le date sono calcolate dalle ricorrenze salvate e si aggiornano automaticamente.</string>
+    <plurals name="main_agenda_upcoming_count">
+        <item quantity="one">%d pagamento in arrivo</item>
+        <item quantity="other">%d pagamenti in arrivo</item>
+    </plurals>
+
+    <!-- Shared components -->
+    <string name="main_cd_back">Indietro</string>
+    <string name="main_status_paid_early">Pagato in anticipo · %1$s</string>
+    <string name="main_status_paid">Pagato · %1$s</string>
+    <string name="main_status_overdue">Scaduto · %1$s</string>
+    <string name="main_status_upcoming">In arrivo · %1$s</string>
+    <string name="main_per_year">/ anno</string>
+
+    <!-- App shell and navigation -->
+    <string name="main_edit_payment_title">Modifica pagamento</string>
+    <string name="main_payment_not_found_title">Pagamento non trovato</string>
+    <string name="main_payment_not_found_message">Torna all’elenco e seleziona una ricorrenza disponibile.</string>
+    <string name="main_nav_home">Home</string>
+    <string name="main_nav_add">Aggiungi</string>
+    <string name="main_nav_settings_short">Opzioni</string>
+    <string name="main_nav_settings">Impostazioni</string>
+
+    <!-- ViewModel errors -->
+    <string name="main_error_import_open_file">Impossibile aprire il file selezionato.</string>
+    <string name="main_error_operation_failed">Operazione non riuscita</string>
+</resources>

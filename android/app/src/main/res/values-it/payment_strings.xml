@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Payment detail screen -->
+    <string name="payment_detail_title">Dettaglio</string>
+    <string name="payment_not_found_title">Pagamento non trovato</string>
+    <string name="payment_not_found_message">Potrebbe essere stato eliminato. Torna all’elenco per continuare.</string>
+    <string name="payment_delete_payment_description">Elimina pagamento</string>
+    <string name="payment_status_no_open">Nessuna scadenza aperta</string>
+    <string name="payment_status_paid_early">Pagato in anticipo · %1$s</string>
+    <string name="payment_status_paid">Pagato · %1$s</string>
+    <string name="payment_status_overdue">Scaduto · %1$s</string>
+    <string name="payment_status_next">Prossimo pagamento · %1$s</string>
+    <string name="payment_frequency_label">Frequenza</string>
+    <string name="payment_next_date_label">Prossima data</string>
+    <string name="payment_reminder_label">Promemoria</string>
+    <string name="payment_reminder_off">Disattivato</string>
+    <string name="payment_state_label">Stato</string>
+    <string name="payment_state_active">Attivo</string>
+    <string name="payment_state_paused">In pausa</string>
+    <string name="payment_history_eyebrow">Storico</string>
+    <string name="payment_history_title">Ultimi pagamenti</string>
+    <string name="payment_history_empty_title">Nessun pagamento registrato</string>
+    <string name="payment_history_empty_message">Usa «Segna come pagato» per creare il primo movimento nello storico.</string>
+    <string name="payment_paid_on">Pagato il %1$s</string>
+    <string name="payment_paid_date_label">Data pagamento</string>
+    <string name="payment_paid_early_hint">Puoi segnarla come pagata anche prima della scadenza.</string>
+    <string name="payment_paid_date_hint">Puoi modificare la data effettiva del pagamento.</string>
+    <string name="payment_history_note">Le occorrenze pagate restano nello storico anche quando modifichi la ricorrenza.</string>
+    <string name="payment_delete_dialog_title">Eliminare il pagamento?</string>
+    <string name="payment_delete_dialog_message">Verranno rimossi anche promemoria e storico. L’azione non può essere annullata.</string>
+
+    <!-- Shared payment actions -->
+    <string name="payment_action_cancel">Annulla</string>
+    <string name="payment_action_confirm">Conferma</string>
+    <string name="payment_action_delete">Elimina</string>
+    <string name="payment_action_edit">Modifica</string>
+    <string name="payment_action_no_due">Nessuna scadenza</string>
+    <string name="payment_action_paid_recorded">Pagamento registrato</string>
+    <string name="payment_action_mark_paid_early">Segna pagata in anticipo</string>
+    <string name="payment_action_mark_paid">Segna come pagato</string>
+
+    <!-- Payment form screen -->
+    <string name="payment_error_name">Inserisci il nome del pagamento.</string>
+    <string name="payment_error_amount">Inserisci un importo maggiore di zero, con al massimo due decimali.</string>
+    <string name="payment_form_edit_title">Modifica pagamento</string>
+    <string name="payment_form_new_title">Nuovo pagamento</string>
+    <string name="payment_form_edit_heading">Modifica ricorrenza</string>
+    <string name="payment_form_new_heading">Nuova ricorrenza</string>
+    <string name="payment_form_subtitle">Bastano pochi dettagli. Potrai modificarli quando vuoi.</string>
+    <string name="payment_form_name_label">Nome del pagamento</string>
+    <string name="payment_form_name_placeholder">Es. Internet casa</string>
+    <string name="payment_form_amount_label">Importo</string>
+    <string name="payment_form_amount_placeholder">0,00</string>
+    <string name="payment_form_category_label">Categoria</string>
+    <string name="payment_form_next_due_label">Prossima scadenza</string>
+    <string name="payment_form_reminder_hint">Avvisa prima della scadenza</string>
+    <string name="payment_form_reminder_advance_label">Anticipo promemoria</string>
+    <string name="payment_reminder_same_day">Il giorno della scadenza</string>
+    <string name="payment_form_color_label">Colore</string>
+    <string name="payment_color_description">Colore %1$d</string>
+    <string name="payment_form_notes_label">Nota (facoltativa)</string>
+    <string name="payment_form_notes_placeholder">Es. piano fibra, numero cliente...</string>
+    <string name="payment_form_active_label">Ricorrenza attiva</string>
+    <string name="payment_form_active_hint">Se in pausa non genera nuove scadenze aperte</string>
+    <string name="payment_form_saving">Salvataggio...</string>
+    <string name="payment_form_save">Salva pagamento</string>
+
+    <plurals name="payment_reminder_days_before">
+        <item quantity="one">%d giorno prima</item>
+        <item quantity="other">%d giorni prima</item>
+    </plurals>
+</resources>

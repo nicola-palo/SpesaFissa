@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2f6f64">
+  <title>CasaChiara — Mock navigabile</title>
+  <link rel="stylesheet" href="mock.css">
+  <script src="mock.js" defer></script>
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9M9 21v-7h6v7"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h3"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3 9a14 14 0 0 1 18 0M6 13a9 9 0 0 1 12 0M9.5 16.5a4 4 0 0 1 5 0"/><circle cx="12" cy="20" r="1"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="m10 8 6 4-6 4Z"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 9l11-2"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
+    <symbol id="i-health" viewBox="0 0 24 24"><path d="M6 7v10M3 10v4M18 7v10M21 10v4M6 12h12M2 12h2M20 12h2"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="m5 11 2-5h10l2 5M3 13a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5H3Z"/><path d="M5 18v2M19 18v2M7 14h.01M17 14h.01"/></symbol>
+    <symbol id="i-work" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7V4h8v3M3 12h18M10 12v2h4v-2"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.4 4.6L18 9l-4.6 1.4L12 15l-1.4-4.6L6 9l4.6-1.4ZM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8ZM5 14l.8 2.2L8 17l-2.2.8L5 20l-.8-2.2L2 17l2.2-.8Z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m14 5 5 5M4 20l3.5-.7L20 6.8 17.2 4 4.7 16.5Z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 6h14a2 2 0 0 1 2 2v11H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12v3"/><path d="M15 11h7v5h-7a2.5 2.5 0 0 1 0-5Z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></symbol>
+    <symbol id="i-euro" viewBox="0 0 24 24"><path d="M18 5a8 8 0 1 0 0 14M4 10h10M4 14h9"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M5 3h14v19l-3-2-2 2-2-2-2 2-2-2-3 2Z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 19 18Z"/><path d="m9 14 3-3 3 3M12 11v7"/></symbol>
+  </svg>
+
+  <div class="stage">
+    <aside class="intro" aria-label="Informazioni sul mock">
+      <div class="brand-mark"><svg class="icon"><use href="#i-wallet"/></svg></div>
+      <p class="intro-kicker">CASACHIARA · PROTOTIPO</p>
+      <h2>Un’anteprima<br>che puoi cliccare.</h2>
+      <p>Esplora il flusso per gestire i pagamenti ricorrenti. Questa prima versione serve a definirti grafica e navigazione, non a salvare dati.</p>
+      <div class="intro-tags"><span>HTML</span><span>CSS</span><span>Mock navigabile</span></div>
+      <div class="intro-tip"><svg class="icon"><use href="#i-info"/></svg><span>Prova <strong>Aggiungi</strong>, apri un pagamento e usa la barra inferiore.</span></div>
+    </aside>
+
+    <div class="phone-wrap">
+      <p class="demo-note"><span></span> Demo navigabile · dati fittizi · nessun salvataggio</p>
+      <main class="phone" aria-label="Anteprima mobile di CasaChiara">
+        <div class="status-bar" aria-hidden="true">
+          <span>9:41</span>
+          <span class="status-icons">5G <i class="signal"></i><i class="battery"></i></span>
+        </div>
+
+        <div class="app-viewport">
+          <section id="screen-home" class="screen active" aria-label="Home">
+            <header class="home-header">
+              <div>
+                <p class="eyebrow">CIAO, ALEX</p>
+                <h1>Le tue uscite,<br><span>sotto controllo.</span></h1>
+              </div>
+              <div class="header-actions">
+                <button class="icon-button notification-button" data-nav="agenda" aria-label="Apri le scadenze"><svg class="icon"><use href="#i-bell"/></svg><i></i></button>
+                <button class="avatar" data-nav="settings" aria-label="Apri impostazioni">A</button>
+              </div>
+            </header>
+
+            <div class="home-content">
+              <section class="balance-card" aria-label="Riepilogo mensile">
+                <div class="balance-top"><span>Totale ricorrente / mese</span><span class="glass-chip">GIUGNO</span></div>
+                <strong class="balance-value">€ 897<span>,36</span></strong>
+                <div class="balance-split"><span><i class="dot paid"></i>€ 776,38 pagati</span><span><i class="dot upcoming"></i>€ 120,98 in arrivo</span></div>
+                <div class="progress-track"><span style="width:87%"></span></div>
+                <div class="progress-labels"><span>87% completato</span><span>5 su 8 pagati</span></div>
+              </section>
+
+              <section class="quick-actions" aria-label="Azioni rapide">
+                <button class="quick-action primary" data-nav="add"><span class="quick-icon"><svg class="icon"><use href="#i-plus"/></svg></span><span><strong>Nuovo pagamento</strong><small>Aggungi una ricorrenza</small></span><svg class="icon chevron"><use href="#i-chevron-right"/></svg></button>
+                <button class="quick-action" data-nav="history"><span class="quick-icon soft"><svg class="icon"><use href="#i-calendar"/></svg></span><span><strong>Storico mensile</strong><small>Rivedi i mesi precedenti</small></span><svg class="icon chevron"><use href="#i-chevron-right"/></svg></button>
+              </section>
+
+              <div class="section-heading"><div><p class="eyebrow">IN ARRIVO</p><h2>Prossimi pagamenti</h2></div><button class="text-button" data-nav="payments">Vedi tutti</button></div>
+              <div class="payment-list">
+                <button class="payment-card" data-payment data-name="Internet casa" data-amount="27,99" data-category="Casa" data-frequency="Mensile" data-due="28 giugno" data-status="In arrivo" data-state="upcoming" data-icon="wifi" data-tone="blue">
+                  <span class="payment-icon tone-blue"><svg class="icon"><use href="#i-wifi"/></svg></span>
+                  <span class="payment-copy"><strong>Internet casa</strong><small>Casa · Domani, 28 giu</small><span class="status-text upcoming">In arrivo</span></span>
+                  <span class="payment-amount"><strong>€ 27,99</strong><svg class="icon"><use href="#i-chevron-right"/></svg></span>
+                </button>
+                <button class="payment-card" data-payment data-name="Netflix" data-amount="12,99" data-category="Svago" data-frequency="Mensile" data-due="30 giugno" data-status="In arrivo" data-state="upcoming" data-icon="play" data-tone="red">
+                  <span class="payment-icon tone-red"><svg class="icon"><use href="#i-play"/></svg></span>
+                  <span class="payment-copy"><strong>Netflix</strong><small>Svago · 30 giu</small><span class="status-text upcoming">In arrivo</span></span>
+                  <span class="payment-amount"><strong>€ 12,99</strong><svg class="icon"><use href="#i-chevron-right"/></svg></span>
+                </button>
+                <button class="payment-card" data-payment data-name="Pulizia casa" data-amount="80,00" data-category="Casa" data-frequency="Mensile" data-due="30 giugno" data-status="In arrivo" data-state="upcoming" data-icon="sparkles" data-tone="teal">
+                  <span class="payment-icon tone-teal"><svg class="icon"><use href="#i-sparkles"/></svg></span>
+                  <span class="payment-copy"><strong>Pulizia casa</strong><small>Casa · 30 giu</small><span class="status-text upcoming">In arrivo</span></span>
+                  <span class="payment-amount"><strong>€ 80,00</strong><svg class="icon"><use href="#i-chevron-right"/></svg></span>
+                </button>
+              </div>
+              <p class="local-note"><svg class="icon"><use href="#i-shield"/></svg> Di default i dati restano sul telefono; il backup Drive sarà facoltativo.</p>
+            </div>
+          </section>
+
+          <section id="screen-payments" class="screen" aria-label="Pagamenti">
+            <header class="simple-header"><div><p class="eyebrow">IL TUO PORTAFOGLIO</p><h1>Pagamenti</h1><p>Gestisci tutte le ricorrenze in un unico posto.</p></div><button class="icon-button" data-nav="add" aria-label="Nuovo pagamento"><svg class="icon"><use href="#i-plus"/></svg></button></header>
+            <div class="screen-content">
+              <label class="search-box"><svg class="icon"><use href="#i-search"/></svg><input id="payment-search" type="search" placeholder="Cerca un pagamento" aria-label="Cerca un pagamento"></label>
+              <div class="filter-chips" role="group" aria-label="Filtra pagamenti">
+                <button class="filter-chip active" data-filter="all">Tutti <span>8</span></button>
+                <button class="filter-chip" data-filter="upcoming">In arrivo <span>3</span></button>
+                <button class="filter-chip" data-filter="paid">Pagati <span>5</span></button>
+                <button class="filter-chip" data-filter="paused">In pausa</button>
+              </div>
+              <div class="list-meta"><strong id="result-count">8 pagamenti</strong><button class="text-button" data-nav="history">Giugno · Storico</button></div>
+              <div id="payments-list" class="payment-list">
+                <button class="payment-card" data-payment data-name="Internet casa" data-amount="27,99" data-category="Casa" data-frequency="Mensile" data-due="28 giugno" data-status="In arrivo" data-state="upcoming" data-icon="wifi" data-tone="blue">
+                  <span class="payment-icon tone-blue"><svg class="icon"><use href="#i-wifi"/></svg></span><span class="payment-copy"><strong>Internet casa</strong><small>Casa · Mensile</small><span class="status-text upcoming">In arrivo · 28 giu</span></span><span class="payment-amount"><strong>€ 27,99</strong><svg class="icon"><use href="#i-chevron-right"/></svg></span>
+                </button>
+                <button class="payment-card" data-payment data-name="Netflix" data-amount="12,99" data-category="Svago" data-frequency="Mensile" data-due="30 giugno" data-status="In arrivo" data-state="upcoming" data-icon="play" data-tone="red">
+                  <span class="payment-icon tone-red"><svg class="icon"><use href="#i-play"/></svg></span><span class="payment-copy"><strong>Netflix</strong><small>Svago · Mensile</small><span class="status-text upcoming">In arrivo · 30 giu</span></span><span class="payment-amount"><strong>€ 12,99</strong><svg class="icon"><use href="#i-chevron-right"/></svg></span>
+                </button>
+                <button class="payment-card" data-payment data-name="Pulizia casa" data-amount="80,00" data-category="Casa" data-frequency="Mensile" data-due="30 giugno" data-status="In arrivo" data-state="upcoming" data-icon="sparkles" data-tone="teal">
+                  <span class="payment-icon tone-teal"><svg class="icon"><use href="#i-sparkles"/></svg></span><span class="payment-copy"><strong>Pulizia casa</strong><small>Casa · Mensile</small><span class="status-text upcoming">In arrivo · 30 giu</span></span><span class="payment-amount"><strong>€ 80,00</strong><svg class="icon"><use href="#i-chevron-right"/></svg></span>
+                </button>
+                <button class="payment-card" data-payment data-name="Assicurazione auto" data-amount="24,50" data-category="Auto" data-frequency="Annuale · € 294,00" data-due="20 giugno" data-status="Pagato" data-state="paid" data-icon="car" data-tone="amber">
+                  <span class="payment-icon tone-amber"><svg class="icon"><use href="#i-car"/></svg></span><span class="payment-copy"><strong>Assicurazione auto</strong><small>Auto · € 294,00 / anno</small><span class="status-text paid">Pagato · 20 giu</span></span><span class="payment-amount"><strong>€ 24,50</strong><small>/ mese</small></span>
+                </button>
+                <button class="payment-card" data-payment data-name="Palestra" data-amount="29,90" data-category="Salute" data-frequency="Mensile" data-due="12 giugno" data-status="Pagato" data-state="paid" data-icon="health" data-tone="orange">
+                  <span class="payment-icon tone-orange"><svg class="icon"><use href="#i-health"/></svg></span><span class="payment-copy"><strong>Palestra</strong><small>Salute · Mensile</small><span class="status-text paid">Pagato · 12 giu</span></span><span class="payment-amount"><strong>€ 29,90</strong><svg class="icon"><use href="#i-chevron-right"/></svg></span>
+                </button>
+                <button class="payment-card" data-payment data-name="Microsoft 365" data-amount="10,99" data-category="Lavoro" data-frequency="Mensile" data-due="8 giugno" data-status="Pagato" data-state="paid" data-icon="work" data-tone="indigo">
+                  <span class="payment-icon tone-indigo"><svg class="icon"><use href="#i-work"/></svg></span><span class="payment-copy"><strong>Microsoft 365</strong><small>Lavoro · Mensile</small><span class="status-text paid">Pagato · 8 giu</span></span><span class="payment-amount"><strong>€ 10,99</strong><svg class="icon"><use href="#i-chevron-right"/></svg></span>
+                </button>
+                <button class="payment-card" data-payment data-name="Spotify" data-amount="10,99" data-category="Svago" data-frequency="Mensile" data-due="5 giugno" data-status="Pagato" data-state="paid" data-icon="music" data-tone="green">
+                  <span class="payment-icon tone-green"><svg class="icon"><use href="#i-music"/></svg></span><span class="payment-copy"><strong>Spotify</strong><small>Svago · Mensile</small><span class="status-text paid">Pagato · 5 giu</span></span><span class="payment-amount"><strong>€ 10,99</strong><svg class="icon"><use href="#i-chevron-right"/></svg></span>
+                </button>
+                <button class="payment-card" data-payment data-name="Affitto casa" data-amount="700,00" data-category="Casa" data-frequency="Mensile" data-due="1 giugno" data-status="Pagato" data-state="paid" data-icon="home" data-tone="violet">
+                  <span class="payment-icon tone-violet"><svg class="icon"><use href="#i-home"/></svg></span><span class="payment-copy"><strong>Affitto casa</strong><small>Casa · Mensile</small><span class="status-text paid">Pagato · 1 giu</span></span><span class="payment-amount"><strong>€ 700,00</strong><svg class="icon"><use href="#i-chevron-right"/></svg></span>
+                </button>
+              </div>
+              <p class="local-note"><svg class="icon"><use href="#i-trash"/></svg> Per eliminare un singolo pagamento, aprilo e usa il cestino in alto a destra.</p>
+              <div id="empty-state" class="empty-state" hidden><span><svg class="icon"><use href="#i-search"/></svg></span><h3>Nessun pagamento</h3><p>Prova a cambiare filtro o termine di ricerca.</p></div>
+            </div>
+          </section>
+
+          <section id="screen-agenda" class="screen" aria-label="Scadenze">
+            <header class="simple-header"><div><p class="eyebrow">PIANIFICA SENZA PENSIERI</p><h1>Scadenze</h1><p>Ciò che arriva, già messo in ordine.</p></div><button class="icon-button" data-nav="history" aria-label="Apri lo storico mensile" title="Storico mensile"><svg class="icon"><use href="#i-calendar"/></svg></button></header>
+            <div class="screen-content">
+              <section class="agenda-summary"><span class="agenda-summary-icon"><svg class="icon"><use href="#i-clock"/></svg></span><div><small>PROSSIMI 30 GIORNI</small><strong>3 pagamenti in arrivo</strong><span>Totale previsto · € 120,98</span></div></section>
+              <div class="section-heading agenda-heading"><div><p class="eyebrow">GIUGNO</p><h2>In arrivo</h2></div><span class="count-badge">3</span></div>
+              <div class="timeline">
+                <button class="timeline-item" data-payment data-name="Internet casa" data-amount="27,99" data-category="Casa" data-frequency="Mensile" data-due="28 giugno" data-status="In arrivo" data-state="upcoming" data-icon="wifi" data-tone="blue"><span class="date-box"><strong>28</strong><small>GIU</small></span><span class="timeline-line"></span><span class="payment-icon tone-blue"><svg class="icon"><use href="#i-wifi"/></svg></span><span class="payment-copy"><strong>Internet casa</strong><small>Casa · Mensile</small></span><strong class="timeline-amount">€ 27,99</strong></button>
+                <button class="timeline-item" data-payment data-name="Netflix" data-amount="12,99" data-category="Svago" data-frequency="Mensile" data-due="30 giugno" data-status="In arrivo" data-state="upcoming" data-icon="play" data-tone="red"><span class="date-box"><strong>30</strong><small>GIU</small></span><span class="timeline-line"></span><span class="payment-icon tone-red"><svg class="icon"><use href="#i-play"/></svg></span><span class="payment-copy"><strong>Netflix</strong><small>Svago · Mensile</small></span><strong class="timeline-amount">€ 12,99</strong></button>
+                <button class="timeline-item" data-payment data-name="Pulizia casa" data-amount="80,00" data-category="Casa" data-frequency="Mensile" data-due="30 giugno" data-status="In arrivo" data-state="upcoming" data-icon="sparkles" data-tone="teal"><span class="date-box"><strong>30</strong><small>GIU</small></span><span class="timeline-line"></span><span class="payment-icon tone-teal"><svg class="icon"><use href="#i-sparkles"/></svg></span><span class="payment-copy"><strong>Pulizia casa</strong><small>Casa · Mensile</small></span><strong class="timeline-amount">€ 80,00</strong></button>
+              </div>
+              <div class="section-heading agenda-heading next-month"><div><p class="eyebrow">LUGLIO</p><h2>Poi</h2></div></div>
+              <div class="timeline">
+                <button class="timeline-item" data-payment data-name="Affitto casa" data-amount="700,00" data-category="Casa" data-frequency="Mensile" data-due="1 luglio" data-status="In arrivo" data-state="upcoming" data-icon="home" data-tone="violet"><span class="date-box"><strong>01</strong><small>LUG</small></span><span class="timeline-line"></span><span class="payment-icon tone-violet"><svg class="icon"><use href="#i-home"/></svg></span><span class="payment-copy"><strong>Affitto casa</strong><small>Casa · Mensile</small></span><strong class="timeline-amount">€ 700,00</strong></button>
+                <button class="timeline-item" data-payment data-name="Spotify" data-amount="10,99" data-category="Svago" data-frequency="Mensile" data-due="5 luglio" data-status="In arrivo" data-state="upcoming" data-icon="music" data-tone="green"><span class="date-box"><strong>05</strong><small>LUG</small></span><span class="timeline-line"></span><span class="payment-icon tone-green"><svg class="icon"><use href="#i-music"/></svg></span><span class="payment-copy"><strong>Spotify</strong><small>Svago · Mensile</small></span><strong class="timeline-amount">€ 10,99</strong></button>
+              </div>
+              <p class="local-note"><svg class="icon"><use href="#i-info"/></svg> Nel mock le date sono fisse e dimostrative.</p>
+            </div>
+          </section>
+
+          <section id="screen-settings" class="screen" aria-label="Impostazioni">
+            <header class="simple-header"><div><p class="eyebrow">IL TUO SPAZIO</p><h1>Impostazioni</h1><p>Preferenze e privacy dell’app.</p></div></header>
+            <div class="screen-content">
+              <section class="profile-card"><span class="profile-avatar">A</span><div><strong>Ciao, Alex</strong><span>Profilo dimostrativo</span></div><span class="local-pill"><i></i> Solo locale</span></section>
+              <div class="section-heading settings-heading"><div><p class="eyebrow">PREFERENZE</p><h2>Promemoria</h2></div></div>
+              <div class="settings-card">
+                <label class="setting-row"><span class="setting-icon tone-violet"><svg class="icon"><use href="#i-bell"/></svg></span><span><strong>Notifiche</strong><small>Avvisi per le prossime scadenze</small></span><input class="switch" type="checkbox" checked data-preference="Notifiche"></label>
+                <button class="setting-row" data-action="toast" data-message="Nel mock la preferenza non viene modificata."><span class="setting-icon tone-blue"><svg class="icon"><use href="#i-clock"/></svg></span><span><strong>Anticipo promemoria</strong><small>3 giorni prima</small></span><svg class="icon chevron"><use href="#i-chevron-right"/></svg></button>
+                <button class="setting-row" data-action="toast" data-message="Valuta dimostrativa: EUR."><span class="setting-icon tone-teal"><svg class="icon"><use href="#i-euro"/></svg></span><span><strong>Valuta</strong><small>Euro · EUR</small></span><svg class="icon chevron"><use href="#i-chevron-right"/></svg></button>
+              </div>
+              <div class="section-heading settings-heading"><div><p class="eyebrow">ASPETTO E DATI</p><h2>Generale</h2></div></div>
+              <div class="settings-card">
+                <button class="setting-row" data-action="toast" data-message="Il tema scuro sarà da valutare nel prossimo mock."><span class="setting-icon tone-indigo"><svg class="icon"><use href="#i-moon"/></svg></span><span><strong>Tema</strong><small>Chiaro</small></span><svg class="icon chevron"><use href="#i-chevron-right"/></svg></button>
+                <button class="setting-row" data-nav="history"><span class="setting-icon tone-amber"><svg class="icon"><use href="#i-cloud"/></svg></span><span><strong>Storico e backup</strong><small>Mesi precedenti, CSV e Drive presto</small></span><svg class="icon chevron"><use href="#i-chevron-right"/></svg></button>
+              </div>
+              <section class="privacy-card"><svg class="icon"><use href="#i-shield"/></svg><div><strong>Locale di default</strong><p>Al momento sono previsti salvataggio locale ed export CSV. Drive arriverà in una versione successiva.</p></div></section>
+              <p class="version-note">CasaChiara · Mock grafico v0.9</p>
+            </div>
+          </section>
+
+          <section id="screen-history" class="screen no-nav" aria-label="Storico mensile">
+            <header class="detail-header"><button class="icon-button" data-action="back" aria-label="Indietro"><svg class="icon"><use href="#i-chevron-left"/></svg></button><strong>Storico mensile</strong><button class="icon-button" data-nav="export" aria-label="Scegli i periodi da esportare" title="Esporta per periodo"><svg class="icon"><use href="#i-download"/></svg></button></header>
+            <div class="screen-content history-screen">
+              <div class="form-intro history-intro"><span class="form-intro-icon"><svg class="icon"><use href="#i-calendar"/></svg></span><div><h1>I tuoi mesi</h1><p>Rivedi spesa, pagamenti e chiusure mensili.</p></div></div>
+
+              <div class="month-list">
+                <details class="month-card" open>
+                  <summary><span class="month-icon tone-violet"><svg class="icon"><use href="#i-calendar"/></svg></span><span class="month-copy"><strong>Giugno</strong><small>In corso · 5 su 8 pagati</small></span><span class="month-total"><strong>€ 897,36</strong><small>€ 120,98 in arrivo</small></span><svg class="icon month-chevron"><use href="#i-chevron-right"/></svg></summary>
+                  <div class="month-details">
+                    <div class="month-row"><span><strong>Affitto casa</strong><small>1 giugno</small></span><strong>€ 700,00</strong><small class="month-status paid">Pagato</small></div>
+                    <div class="month-row"><span><strong>Internet casa</strong><small>28 giugno</small></span><strong>€ 27,99</strong><small class="month-status upcoming">In arrivo</small></div>
+                    <div class="month-row"><span><strong>Netflix</strong><small>30 giugno</small></span><strong>€ 12,99</strong><small class="month-status upcoming">In arrivo</small></div>
+                    <p class="month-more">Altri 5 movimenti inclusi nel totale.</p>
+                    <button class="month-export" data-action="toast" data-message="Export di giugno simulato: nessun file viene creato."><svg class="icon"><use href="#i-download"/></svg>Esporta giugno in CSV</button>
+                  </div>
+                </details>
+
+                <details class="month-card">
+                  <summary><span class="month-icon tone-blue"><svg class="icon"><use href="#i-calendar"/></svg></span><span class="month-copy"><strong>Maggio</strong><small>Chiuso · 8 su 8 pagati</small></span><span class="month-total"><strong>€ 897,36</strong><small>Totale pagato</small></span><svg class="icon month-chevron"><use href="#i-chevron-right"/></svg></summary>
+                  <div class="month-details">
+                    <div class="month-row"><span><strong>Affitto casa</strong><small>1 maggio</small></span><strong>€ 700,00</strong><small class="month-status paid">Pagato</small></div>
+                    <div class="month-row"><span><strong>Internet casa</strong><small>28 maggio</small></span><strong>€ 27,99</strong><small class="month-status paid">Pagato</small></div>
+                    <div class="month-row"><span><strong>Pulizia casa</strong><small>30 maggio</small></span><strong>€ 80,00</strong><small class="month-status paid">Pagato</small></div>
+                    <p class="month-more">Altri 5 movimenti inclusi nel totale.</p>
+                    <button class="month-export" data-action="toast" data-message="Export di maggio simulato: nessun file viene creato."><svg class="icon"><use href="#i-download"/></svg>Esporta maggio in CSV</button>
+                  </div>
+                </details>
+
+                <details class="month-card">
+                  <summary><span class="month-icon tone-teal"><svg class="icon"><use href="#i-calendar"/></svg></span><span class="month-copy"><strong>Aprile</strong><small>Chiuso · 7 su 7 pagati</small></span><span class="month-total"><strong>€ 886,37</strong><small>Totale pagato</small></span><svg class="icon month-chevron"><use href="#i-chevron-right"/></svg></summary>
+                  <div class="month-details">
+                    <div class="month-row"><span><strong>Affitto casa</strong><small>1 aprile</small></span><strong>€ 700,00</strong><small class="month-status paid">Pagato</small></div>
+                    <div class="month-row"><span><strong>Internet casa</strong><small>28 aprile</small></span><strong>€ 27,99</strong><small class="month-status paid">Pagato</small></div>
+                    <div class="month-row"><span><strong>Palestra</strong><small>12 aprile</small></span><strong>€ 29,90</strong><small class="month-status paid">Pagato</small></div>
+                    <p class="month-more">Altri 4 movimenti inclusi nel totale.</p>
+                    <button class="month-export" data-action="toast" data-message="Export di aprile simulato: nessun file viene creato."><svg class="icon"><use href="#i-download"/></svg>Esporta aprile in CSV</button>
+                  </div>
+                </details>
+
+                <details class="month-card">
+                  <summary><span class="month-icon tone-amber"><svg class="icon"><use href="#i-calendar"/></svg></span><span class="month-copy"><strong>Marzo</strong><small>Chiuso · 6 su 6 pagati</small></span><span class="month-total"><strong>€ 875,38</strong><small>Totale pagato</small></span><svg class="icon month-chevron"><use href="#i-chevron-right"/></svg></summary>
+                  <div class="month-details">
+                    <div class="month-row"><span><strong>Affitto casa</strong><small>1 marzo</small></span><strong>€ 700,00</strong><small class="month-status paid">Pagato</small></div>
+                    <div class="month-row"><span><strong>Internet casa</strong><small>28 marzo</small></span><strong>€ 27,99</strong><small class="month-status paid">Pagato</small></div>
+                    <div class="month-row"><span><strong>Palestra</strong><small>12 marzo</small></span><strong>€ 29,90</strong><small class="month-status paid">Pagato</small></div>
+                    <p class="month-more">Altri 3 movimenti inclusi nel totale.</p>
+                    <button class="month-export" data-action="toast" data-message="Export di marzo simulato: nessun file viene creato."><svg class="icon"><use href="#i-download"/></svg>Esporta marzo in CSV</button>
+                  </div>
+                </details>
+              </div>
+
+              <section class="backup-card">
+                <div class="backup-heading"><span class="setting-icon tone-blue"><svg class="icon"><use href="#i-cloud"/></svg></span><div><strong>Backup ed esportazione</strong><p>Scegli come conservare una copia dei tuoi dati.</p></div></div>
+                <div class="backup-local"><svg class="icon"><use href="#i-shield"/></svg><span><strong>Salvataggio locale</strong><small>Automatico nella app reale, senza account</small></span><span class="local-pill"><i></i>Default</span></div>
+                <div class="backup-actions"><button class="secondary-button" data-action="toast" data-message="Export CSV simulato: nessun file viene creato."><svg class="icon"><use href="#i-download"/></svg>Esporta CSV</button><button class="primary-button drive-button" type="button" disabled title="Disponibile in un prossimo aggiornamento" aria-describedby="drive-note"><svg class="icon"><use href="#i-cloud"/></svg>Collega Drive</button></div>
+                <p id="drive-note" class="backup-note">Drive sarà disponibile in un prossimo aggiornamento e richiederà internet e autorizzazione Google. Per ora sono previsti salvataggio locale ed export CSV.</p>
+              </section>
+            </div>
+          </section>
+
+          <section id="screen-export" class="screen no-nav" aria-label="Esporta dati">
+            <header class="detail-header"><button class="icon-button" data-action="back" aria-label="Indietro"><svg class="icon"><use href="#i-chevron-left"/></svg></button><strong>Esporta dati</strong><span class="header-spacer"></span></header>
+            <form id="export-form" class="add-form">
+              <div class="screen-content export-content">
+                <div class="form-intro export-intro"><span class="form-intro-icon"><svg class="icon"><use href="#i-download"/></svg></span><div><h1>Scegli il periodo</h1><p>Seleziona uno o più mesi, anche appartenenti ad anni diversi.</p></div></div>
+
+                <section class="export-format-card"><span class="setting-icon tone-violet"><svg class="icon"><use href="#i-receipt"/></svg></span><div><strong>Un unico file CSV</strong><p>Una riga per pagamento, con colonne Mese e Anno. Più semplice da aprire e filtrare in Excel.</p></div><span class="format-badge">CSV</span></section>
+
+                <div class="section-heading export-section-heading"><div><p class="eyebrow">PERIODO</p><h2>Mesi e anni</h2></div><span id="export-selected-count" class="export-count">1 mese</span></div>
+                <div class="export-selection-actions"><button type="button" class="text-button" data-action="export-all">Seleziona tutto</button><button type="button" class="text-button muted-action" data-action="export-none">Deseleziona</button></div>
+
+                <section class="year-block" aria-labelledby="year-2025-label">
+                  <div class="year-header"><label class="year-toggle"><input type="checkbox" data-year-toggle="2025"><span id="year-2025-label">2025</span></label><small id="year-count-2025">1 mese selezionato</small></div>
+                  <details class="month-dropdown">
+                    <summary><span>Seleziona i mesi</span><svg class="icon dropdown-chevron"><use href="#i-chevron-right"/></svg></summary>
+                    <div class="month-grid">
+                      <label class="month-option"><input type="checkbox" value="2025-01" data-export-month data-year="2025"><span>Gennaio</span></label>
+                      <label class="month-option"><input type="checkbox" value="2025-02" data-export-month data-year="2025"><span>Febbraio</span></label>
+                      <label class="month-option"><input type="checkbox" value="2025-03" data-export-month data-year="2025"><span>Marzo</span></label>
+                      <label class="month-option"><input type="checkbox" value="2025-04" data-export-month data-year="2025"><span>Aprile</span></label>
+                      <label class="month-option"><input type="checkbox" value="2025-05" data-export-month data-year="2025"><span>Maggio</span></label>
+                      <label class="month-option"><input type="checkbox" value="2025-06" data-export-month data-year="2025" checked><span>Giugno</span></label>
+                      <label class="month-option"><input type="checkbox" value="2025-07" data-export-month data-year="2025"><span>Luglio</span></label>
+                      <label class="month-option"><input type="checkbox" value="2025-08" data-export-month data-year="2025"><span>Agosto</span></label>
+                      <label class="month-option"><input type="checkbox" value="2025-09" data-export-month data-year="2025"><span>Settembre</span></label>
+                      <label class="month-option"><input type="checkbox" value="2025-10" data-export-month data-year="2025"><span>Ottobre</span></label>
+                      <label class="month-option"><input type="checkbox" value="2025-11" data-export-month data-year="2025"><span>Novembre</span></label>
+                      <label class="month-option"><input type="checkbox" value="2025-12" data-export-month data-year="2025"><span>Dicembre</span></label>
+                    </div>
+                  </details>
+                </section>
+
+                <section class="year-block" aria-labelledby="year-2024-label">
+                  <div class="year-header"><label class="year-toggle"><input type="checkbox" data-year-toggle="2024"><span id="year-2024-label">2024</span></label><small id="year-count-2024">0 mesi selezionati</small></div>
+                  <details class="month-dropdown">
+                    <summary><span>Seleziona i mesi</span><svg class="icon dropdown-chevron"><use href="#i-chevron-right"/></svg></summary>
+                    <div class="month-grid">
+                      <label class="month-option"><input type="checkbox" value="2024-01" data-export-month data-year="2024"><span>Gennaio</span></label>
+                      <label class="month-option"><input type="checkbox" value="2024-02" data-export-month data-year="2024"><span>Febbraio</span></label>
+                      <label class="month-option"><input type="checkbox" value="2024-03" data-export-month data-year="2024"><span>Marzo</span></label>
+                      <label class="month-option"><input type="checkbox" value="2024-04" data-export-month data-year="2024"><span>Aprile</span></label>
+                      <label class="month-option"><input type="checkbox" value="2024-05" data-export-month data-year="2024"><span>Maggio</span></label>
+                      <label class="month-option"><input type="checkbox" value="2024-06" data-export-month data-year="2024"><span>Giugno</span></label>
+                      <label class="month-option"><input type="checkbox" value="2024-07" data-export-month data-year="2024"><span>Luglio</span></label>
+                      <label class="month-option"><input type="checkbox" value="2024-08" data-export-month data-year="2024"><span>Agosto</span></label>
+                      <label class="month-option"><input type="checkbox" value="2024-09" data-export-month data-year="2024"><span>Settembre</span></label>
+                      <label class="month-option"><input type="checkbox" value="2024-10" data-export-month data-year="2024"><span>Ottobre</span></label>
+                      <label class="month-option"><input type="checkbox" value="2024-11" data-export-month data-year="2024"><span>Novembre</span></label>
+                      <label class="month-option"><input type="checkbox" value="2024-12" data-export-month data-year="2024"><span>Dicembre</span></label>
+                    </div>
+                  </details>
+                </section>
+                <p class="local-note"><svg class="icon"><use href="#i-info"/></svg> Periodi dimostrativi. Nella app reale gli anni disponibili verranno generati dai dati salvati.</p>
+              </div>
+              <div class="form-actions"><button type="button" class="secondary-button" data-action="back">Annulla</button><button id="export-submit" type="submit" class="primary-button"><svg class="icon"><use href="#i-download"/></svg><span id="export-submit-label">Esporta 1 mese</span></button></div>
+            </form>
+          </section>
+
+          <section id="screen-detail" class="screen no-nav" aria-label="Dettaglio pagamento">
+            <header class="detail-header"><button class="icon-button" data-action="back" aria-label="Indietro"><svg class="icon"><use href="#i-chevron-left"/></svg></button><strong>Dettaglio</strong><button class="icon-button danger-icon-button" data-action="delete-payment" aria-label="Elimina pagamento" title="Elimina pagamento"><svg class="icon"><use href="#i-trash"/></svg></button></header>
+            <div class="screen-content">
+              <section class="detail-hero">
+                <span id="detail-icon" class="payment-icon detail-icon tone-blue"><svg class="icon"><use id="detail-icon-use" href="#i-wifi"/></svg></span>
+                <p id="detail-category" class="eyebrow">CASA · MENSILE</p>
+                <h1 id="detail-name">Internet casa</h1>
+                <strong id="detail-amount" class="detail-amount">€ 27,99</strong>
+                <span id="detail-status" class="detail-status upcoming"><i></i>Prossimo pagamento · 28 giugno</span>
+              </section>
+              <section class="detail-grid">
+                <div><span>Frequenza</span><strong id="detail-frequency">Mensile</strong></div>
+                <div><span>Prossima data</span><strong id="detail-due">28 giugno</strong></div>
+                <div><span>Promemoria</span><strong>3 giorni prima</strong></div>
+                <div><span>Stato</span><strong id="detail-state">Attivo</strong></div>
+              </section>
+              <div class="section-heading detail-section-title"><div><p class="eyebrow">STORICO</p><h2>Ultimi pagamenti</h2></div></div>
+              <div class="history-card">
+                <div><span class="history-check"><svg class="icon"><use href="#i-check"/></svg></span><span><strong>Maggio</strong><small>Pagamento registrato</small></span><strong id="history-amount-one">€ 27,99</strong></div>
+                <div><span class="history-check"><svg class="icon"><use href="#i-check"/></svg></span><span><strong>Aprile</strong><small>Pagamento registrato</small></span><strong id="history-amount-two">€ 27,99</strong></div>
+              </div>
+              <p class="local-note"><svg class="icon"><use href="#i-info"/></svg> Storia dimostrativa: il mock non legge né scrive dati reali.</p>
+            </div>
+            <div class="detail-actions"><button class="secondary-button" data-nav="add"><svg class="icon"><use href="#i-edit"/></svg>Modifica</button><button id="detail-pay" class="primary-button" data-action="paid"><svg class="icon"><use href="#i-check"/></svg><span>Segna come pagato</span></button></div>
+          </section>
+
+          <section id="screen-add" class="screen no-nav" aria-label="Nuovo pagamento">
+            <header class="detail-header"><button class="icon-button" data-action="back" aria-label="Annulla"><svg class="icon"><use href="#i-x"/></svg></button><strong>Nuovo pagamento</strong><span class="header-spacer"></span></header>
+            <form id="payment-form" class="add-form">
+              <div class="screen-content payment-form">
+                <div class="form-intro"><span class="form-intro-icon"><svg class="icon"><use href="#i-plus"/></svg></span><div><h1>Nuova ricorrenza</h1><p>Bastano pochi dettagli. Potrai modificarli quando vuoi.</p></div></div>
+                <div class="form-card">
+                  <label class="field"><span>Nome del pagamento</span><input type="text" placeholder="Es. Internet casa" autocomplete="off"></label>
+                  <label class="field"><span>Importo</span><span class="amount-input"><b>€</b><input type="text" inputmode="decimal" placeholder="0,00" autocomplete="off"></span></label>
+                  <fieldset class="field"><legend>Categoria</legend><div class="category-options"><label><input type="radio" name="category" checked><span>Casa</span></label><label><input type="radio" name="category"><span>Svago</span></label><label><input type="radio" name="category"><span>Auto</span></label><label><input type="radio" name="category"><span>Salute</span></label><label><input type="radio" name="category"><span>Altro</span></label></div></fieldset>
+                </div>
+                <div class="form-card">
+                  <label class="field"><span>Frequenza</span><span class="select-wrap"><select><option>Ogni mese</option><option>Ogni settimana</option><option>Ogni anno</option><option>Ogni 2 mesi</option><option>Ogni 3 mesi</option></select><svg class="icon"><use href="#i-chevron-right"/></svg></span></label>
+                  <label class="field"><span>Prossima scadenza</span><input type="date"></label>
+                  <label class="setting-row reminder-row"><span class="setting-icon tone-violet"><svg class="icon"><use href="#i-bell"/></svg></span><span><strong>Promemoria</strong><small>3 giorni prima della scadenza</small></span><input class="switch" type="checkbox" checked></label>
+                </div>
+                <div class="form-card">
+                  <fieldset class="field color-field"><legend>Colore</legend><div class="color-options"><label class="color-violet"><input type="radio" name="color" checked><span></span></label><label class="color-blue"><input type="radio" name="color"><span></span></label><label class="color-teal"><input type="radio" name="color"><span></span></label><label class="color-amber"><input type="radio" name="color"><span></span></label><label class="color-red"><input type="radio" name="color"><span></span></label></div></fieldset>
+                  <label class="field"><span>Nota <small>Facoltativa</small></span><textarea rows="3" placeholder="Es. piano fibra, numero cliente..."></textarea></label>
+                </div>
+              </div>
+              <div class="form-actions"><button type="button" class="secondary-button" data-action="back">Annulla</button><button type="submit" class="primary-button"><svg class="icon"><use href="#i-check"/></svg>Salva pagamento</button></div>
+            </form>
+          </section>
+
+          <nav id="bottom-nav" class="bottom-nav" aria-label="Navigazione principale">
+            <button class="nav-item active" data-nav="home"><svg class="icon"><use href="#i-home"/></svg><span>Home</span></button>
+            <button class="nav-item" data-nav="payments"><svg class="icon"><use href="#i-card"/></svg><span>Pagamenti</span></button>
+            <button class="nav-item nav-add" data-nav="add" aria-label="Aggiungi pagamento"><span class="nav-add-icon"><svg class="icon"><use href="#i-plus"/></svg></span><span>Aggiungi</span></button>
+            <button class="nav-item" data-nav="agenda"><svg class="icon"><use href="#i-calendar"/></svg><span>Scadenze</span></button>
+            <button class="nav-item" data-nav="settings"><svg class="icon"><use href="#i-settings"/></svg><span class="nav-label-full">Impostazioni</span><span class="nav-label-short">Opzioni</span></button>
+          </nav>
+          <div id="delete-dialog" class="dialog-backdrop" hidden>
+            <section class="delete-dialog" role="alertdialog" aria-modal="true" aria-labelledby="delete-title" aria-describedby="delete-description">
+              <span class="delete-dialog-icon"><svg class="icon"><use href="#i-trash"/></svg></span>
+              <h2 id="delete-title">Eliminare il pagamento?</h2>
+              <p id="delete-description"><strong id="delete-payment-name">Internet casa</strong> · <span id="delete-payment-amount">€ 27,99</span><span class="delete-mock-note">Verranno rimossi anche promemoria e storico.<br>Nel mock nessun dato viene eliminato.</span></p>
+              <div class="delete-dialog-actions"><button id="delete-cancel" type="button" class="secondary-button" data-action="close-delete">Annulla</button><button type="button" class="danger-button" data-action="confirm-delete">Elimina</button></div>
+            </section>
+          </div>
+          <div id="toast" class="toast" role="status" aria-live="polite"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

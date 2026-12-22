@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recurrence_monthly">Every month</string>
+    <string name="recurrence_monthly_short">Monthly</string>
+    <string name="recurrence_weekly">Every week</string>
+    <string name="recurrence_weekly_short">Weekly</string>
+    <string name="recurrence_every_2_months">Every 2 months</string>
+    <string name="recurrence_every_2_months_short">Every 2 months</string>
+    <string name="recurrence_every_3_months">Every 3 months</string>
+    <string name="recurrence_every_3_months_short">Every 3 months</string>
+    <string name="recurrence_yearly">Every year</string>
+    <string name="recurrence_yearly_short">Yearly</string>
+
+    <string name="category_home">Home</string>
+    <string name="category_leisure">Leisure</string>
+    <string name="category_auto">Car</string>
+    <string name="category_health">Health</string>
+    <string name="category_work">Work</string>
+    <string name="category_other">Other</string>
+</resources>

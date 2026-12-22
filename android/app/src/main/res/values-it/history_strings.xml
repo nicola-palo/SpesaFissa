@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_title">Storico mensile</string>
+    <string name="history_export_action_description">Scegli i periodi da esportare</string>
+
+    <string name="history_your_months_title">I tuoi mesi</string>
+    <string name="history_your_months_subtitle">Rivedi spesa, pagamenti e chiusure mensili.</string>
+
+    <string name="history_empty_title">Nessuno storico</string>
+    <string name="history_empty_message">I mesi compariranno qui dopo il salvataggio della prima ricorrenza.</string>
+
+    <string name="history_backup_title">Backup ed esportazione</string>
+    <string name="history_backup_subtitle">Scegli come conservare una copia dei tuoi dati.</string>
+    <string name="history_local_save_title">Salvataggio locale</string>
+    <string name="history_local_save_subtitle">Automatico su questo telefono</string>
+    <string name="history_active_badge">Attivo</string>
+    <string name="history_export_csv_button">Esporta CSV</string>
+    <string name="history_connect_drive_button">Collega Drive</string>
+    <string name="history_import_csv_button">Importa CSV</string>
+    <string name="history_drive_note">Drive sarà disponibile in un prossimo aggiornamento. Per ora puoi salvare una copia con il CSV.</string>
+
+    <string name="history_total_title">Totale delle spese</string>
+    <plurals name="history_months_count">
+        <item quantity="one">%d mese</item>
+        <item quantity="other">%d mesi</item>
+    </plurals>
+    <plurals name="history_items_count">
+        <item quantity="one">%d movimento</item>
+        <item quantity="other">%d movimenti</item>
+    </plurals>
+    <string name="history_total_summary">%1$s · %2$s</string>
+    <string name="history_paid_count">Pagato · %1$d/%2$d</string>
+    <string name="history_all_paid">Tutto pagato</string>
+    <string name="history_upcoming">In arrivo</string>
+
+    <string name="history_month_paid_count">%1$d su %2$d pagati</string>
+    <string name="history_month_fully_paid">Totale pagato</string>
+    <string name="history_month_remaining">%1$s in arrivo</string>
+    <string name="history_status_paid">Pagato</string>
+    <string name="history_status_overdue">Scaduto</string>
+    <string name="history_export_month_button">Esporta %1$s in CSV</string>
+</resources>

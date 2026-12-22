@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Payment repository errors -->
+    <string name="data_error_payment_not_found">Payment not found</string>
+    <string name="data_error_paid_date_future">The payment date cannot be in the future.</string>
+    <string name="data_error_import_paid_date_future">Row %1$d: the payment date cannot be in the future.</string>
+    <string name="data_error_payment_name_required">Name is required</string>
+    <string name="data_error_payment_amount_positive">The amount must be greater than zero</string>
+    <string name="data_error_payment_reminder_days">Invalid reminder lead time</string>
+
+    <!-- CSV import errors -->
+    <string name="data_error_csv_empty">The CSV file is empty.</string>
+    <string name="data_error_csv_missing_headers">Missing headers: %1$s. Use a CSV exported from SpesaFissa.</string>
+    <string name="data_error_csv_row">Row %1$d: %2$s</string>
+    <string name="data_error_csv_required_field">%1$s is required.</string>
+    <string name="data_error_csv_invalid_date">%1$s is invalid: %2$s.</string>
+    <string name="data_error_csv_invalid_amount">Invalid EUR amount.</string>
+    <string name="data_error_csv_invalid_estimated_first_due_date">Invalid estimated first due date.</string>
+    <string name="data_error_csv_invalid_recurrence">Invalid recurrence: %1$s.</string>
+    <string name="data_error_csv_unclosed_quotes">Unclosed quotes in the CSV file.</string>
+
+    <!-- Localized labels used only in CSV error messages -->
+    <string name="data_field_name">Name</string>
+    <string name="data_field_recurrence">Recurrence</string>
+    <string name="data_field_due_date">Due date</string>
+    <string name="data_field_paid_date">Payment date</string>
+    <string name="data_field_first_due_date">First due date</string>
+    <string name="data_field_import_limit">Import limit</string>
+
+    <!-- Due payment notifications -->
+    <string name="data_notification_channel_name">%1$s reminders</string>
+    <string name="data_notification_channel_description">Alerts for upcoming recurring payments</string>
+    <string name="data_notification_payment_overdue">Payment overdue</string>
+    <string name="data_notification_payment_due_today">Payment due today</string>
+    <string name="data_notification_payment_upcoming">Upcoming payment</string>
+    <string name="data_notification_payment_body">%1$s · %2$s · %3$s</string>
+</resources>
